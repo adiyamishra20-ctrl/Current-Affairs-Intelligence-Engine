@@ -1,0 +1,5 @@
+claim_a,claim_b,gold
+"The bank increased rates.","The bank raised rates.",entailment
+"The bank increased rates.","The bank cut rates.",contradiction
+"The programme targets students.","The programme targets workers.",neutral
+"The policy rate was unchanged.","The policy rate was increased.",contradiction
